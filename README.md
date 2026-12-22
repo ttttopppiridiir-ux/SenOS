@@ -1,0 +1,2 @@
+# SenOS
+Bình thường
